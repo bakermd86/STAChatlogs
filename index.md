@@ -7,6 +7,7 @@
 - [S02-E08 - Witless for the Prosecution (Part 4)](episodes/s02_e08_witless_4)
 - [S02-E08 - Witless for the Prosecution (Part 5)](episodes/s02_e08_witless_5)
 - [S02-E08 - Witless for the Prosecution (Part 6)](episodes/s02_e08_witless_6)
+- [S02-E08 - Witless for the Prosecution (Part 7)](episodes/s02_e08_witless_7)
 
 ## Past Episodes
 
